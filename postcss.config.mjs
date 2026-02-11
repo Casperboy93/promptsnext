@@ -1,3 +1,6 @@
+/**
+ * PostCSS config using Tailwind CSS v4 plugin.
+ */
 const config = {
   plugins: {
     "@tailwindcss/postcss": {},

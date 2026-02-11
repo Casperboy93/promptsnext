@@ -1,7 +1,18 @@
+/**
+ * Next.js configuration enabling remote images from ImageKit.
+ */
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "ik.imagekit.io",
+        pathname: "/palladium/**",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
